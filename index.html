@@ -56,7 +56,7 @@
        color:var(--gold);font-size:17px;cursor:pointer;line-height:1}
   .btn:hover:not(:disabled){background:rgba(218,183,122,.16)}
   .btn:disabled{opacity:.28;cursor:default}
-  .count{font-size:12px;min-width:82px;text-align:center;color:rgba(243,236,224,.9)}
+  .count{font-size:17px;font-weight:600;min-width:118px;text-align:center;color:#f3ece0;letter-spacing:.03em}
   @media (max-width:600px){
     .bar{gap:9px;padding:9px 12px;flex-wrap:wrap}
     .brand img{width:36px}
@@ -93,7 +93,7 @@
 
 <footer class="foot">
   <button class="btn" id="next" aria-label="الصفحة التالية">‹</button>
-  <span class="count" id="count">١ / ٥</span>
+  <span class="count" id="count">١ من ٥</span>
   <button class="btn" id="prev" aria-label="الصفحة السابقة">›</button>
 </footer>
 
@@ -111,7 +111,7 @@
   function show(n){
     i = Math.max(0, Math.min(pages.length - 1, n));
     img.src = pages[i].src; img.alt = pages[i].alt;
-    count.textContent = ar(i + 1) + ' / ' + ar(pages.length);
+    count.textContent = ar(i + 1) + ' من ' + ar(pages.length);
     document.getElementById('prev').disabled = (i === 0);
     document.getElementById('next').disabled = (i === pages.length - 1);
   }
