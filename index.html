@@ -96,7 +96,7 @@
   <button class="nav" id="prev" aria-label="الصفحة السابقة">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
   </button>
-  <span class="count" id="count">١ من ٢٣</span>
+  <span class="count" id="count">١ من ٢٥</span>
   <button class="nav" id="next" aria-label="الصفحة التالية">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
   </button>
@@ -111,8 +111,9 @@
 
   var pages = [
     {src:'img/cover.jpg',            sec:'',  alt:'غلاف الكتاب'},
+    {src:'img/pages/2.jpg',          sec:'',  alt:'صفحة العنوان'},
+    {src:'img/pages/6.jpg',          sec:'الفهرس', alt:'الفهرس'},
     {src:'img/pages/9.jpg',          sec:'تقديم', alt:'تقديم رئيس المعهد'},
-    {src:'img/pages/6.jpg',          sec:'',  alt:'الفهرس'},
     {src:'img/pages/12.jpg',         sec:S1, alt:'صفحة من الفصل الأول'},
     {src:'img/pages/15.jpg',         sec:S1, alt:'صفحة من الفصل الأول'},
     {src:'img/pages/18.jpg',         sec:S1, alt:'صفحة من الفصل الأول'},
@@ -132,7 +133,8 @@
     {src:'img/pages/69.jpg',         sec:S3, alt:'صفحة من الفصل الثالث'},
     {src:'img/pages/73.jpg',         sec:S4, alt:'صفحة من الفصل الرابع'},
     {src:'img/pages/84.jpg',         sec:S5, alt:'صفحة من الملاحق'},
-    {src:'img/pages/88.jpg',         sec:S5, alt:'صفحة من الملاحق'}
+    {src:'img/pages/88.jpg',         sec:S5, alt:'صفحة من الملاحق'},
+    {src:'img/back.jpg',             sec:'',  alt:'ظهر الغلاف'}
   ];
 
   var i = 0, img = document.getElementById('leafImg'), count = document.getElementById('count');
