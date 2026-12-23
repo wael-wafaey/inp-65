@@ -40,10 +40,10 @@
          padding:18px;min-height:0}
   .stage::before{content:"";position:absolute;inset:10px 26px;border:1px solid rgba(218,183,122,.14);
                  border-radius:14px;pointer-events:none}
-  .leaf{position:relative;height:100%;max-height:100%;aspect-ratio:901/1196;max-width:100%;
-        border-radius:3px;overflow:hidden;background:#0d1013;
+  .leaf{position:relative;display:flex;align-items:center;justify-content:center;
+        max-height:100%;max-width:100%;border-radius:3px;overflow:hidden;background:#0d1013;
         box-shadow:0 22px 54px rgba(0,0,0,.55), 0 1px 0 rgba(218,183,122,.45)}
-  .leaf img{width:100%;height:100%;display:block;object-fit:contain;background:#fff}
+  .leaf img{display:block;max-height:100%;max-width:100%;width:auto;height:auto;background:#fff}
   .note{position:absolute;top:50%;transform:translateY(-50%);inset-inline-end:calc(50% + min(22vw,210px) + 30px);
         width:220px;border:1px solid rgba(218,183,122,.4);border-radius:12px;padding:13px 15px;
         background:linear-gradient(180deg,rgba(23,27,32,.94),rgba(15,19,23,.94))}
@@ -106,7 +106,7 @@
     {src:'img/p5.jpg', alt:'صفحة من الكتاب'}
   ];
   var i = 0, img = document.getElementById('leafImg'), count = document.getElementById('count');
-  var AR = ['١','٢','٣','٤','٥','٦','٧','٨','٩','١٠'];
+  var AR = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
   function ar(n){ return String(n).split('').map(function(d){ return AR[+d]; }).join(''); }
   function show(n){
     i = Math.max(0, Math.min(pages.length - 1, n));
