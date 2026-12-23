@@ -40,10 +40,10 @@
          padding:18px;min-height:0}
   .stage::before{content:"";position:absolute;inset:10px 26px;border:1px solid rgba(218,183,122,.14);
                  border-radius:14px;pointer-events:none}
-  .leaf{position:relative;display:flex;align-items:center;justify-content:center;
-        max-height:100%;max-width:100%;border-radius:3px;overflow:hidden;background:#0d1013;
+  .leaf{position:relative;display:block;line-height:0;border-radius:3px;overflow:hidden;background:#0d1013;
         box-shadow:0 22px 54px rgba(0,0,0,.55), 0 1px 0 rgba(218,183,122,.45)}
-  .leaf img{display:block;max-height:100%;max-width:100%;width:auto;height:auto;background:#fff}
+  .leaf img{display:block;width:auto;height:auto;background:#fff;object-fit:contain;
+            max-width:calc(100vw - 56px);max-height:calc(100vh - 210px)}
   .note{position:absolute;top:50%;transform:translateY(-50%);inset-inline-end:calc(50% + min(22vw,210px) + 30px);
         width:220px;border:1px solid rgba(218,183,122,.4);border-radius:12px;padding:13px 15px;
         background:linear-gradient(180deg,rgba(23,27,32,.94),rgba(15,19,23,.94))}
